@@ -1,0 +1,16 @@
+===== SERVER LOG REPORT =====
+Total lines      : 24
+Total words      : 150
+Total characters : 1185
+
+Severity count:
+  INFO : 12
+  WARNING : 6
+  ERROR : 6
+
+Top 5 most frequent words (from messages):
+  successfully -> 6
+  user -> 6
+  successful -> 6
+  is -> 6
+  server -> 3
